@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" role="img" aria-label="Profile avatar">
+  <rect width="768" height="768" fill="#ececec" />
+  <circle cx="384" cy="286" r="128" fill="#29b3c9" />
+  <path d="M118 632C165 553 260 505 384 505C508 505 603 553 650 632C581 703 489 746 384 746C279 746 187 703 118 632Z" fill="#29b3c9" />
+  <ellipse cx="384" cy="500" rx="48" ry="24" fill="#ececec" />
+</svg>
